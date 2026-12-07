@@ -14,9 +14,9 @@ header{background:linear-gradient(#080706e3,transparent)}.hero h1,.hero em{text-
 @media(max-aspect-ratio:4/5){.tabs button,.steps button{flex:1}}
 @media(min-width:1900px){body{font-size:21px}nav,.btn,#lang,.actions,[data-order],.legend{font-size:20px}.copy p{max-width:450px}.service p{max-width:600px}}
 body:not(.ready) #stage{background:#0a0909}body:not(.ready) #stage:before{background:var(--still,url(still0.jpg)) center/auto 87% no-repeat;opacity:1}
-[data-scene="1"]{--still:url(still1.jpg)}[data-scene="2"]{--still:url(still2.jpg)}[data-scene="3"]{--still:url(still3.jpg)}[data-scene="4"]{--still:url(still4.jpg)}[data-scene="5"]{--still:url(still5.jpg)}[data-scene="6"]{--still:url(still6.jpg)}
+[data-scene="1"]{--still:url(still1.jpg)}[data-scene="2"]{--still:url(still2.jpg)}[data-scene="3"]{--still:url(still3.jpg)}[data-scene="4"]{--still:url(still4.jpg)}[data-scene="5"]{--still:url(still5.jpg)}[data-scene="9"]{--still:url(still6.jpg)}
 body[data-scene]:not(.ready):not([data-scene="0"]) #stage:before{background-position:92% center;background-size:min(50vw,68vh) auto}
-body[data-scene="6"]:not(.ready) #stage:before{background-position:6% center}
+body[data-scene="9"]:not(.ready) #stage:before{background-position:6% center}
 [dir=rtl] body[data-scene]:not(.ready):not([data-scene="0"]) #stage:before{background-position:8% center}
-[dir=rtl] body[data-scene="6"]:not(.ready) #stage:before{background-position:94% center}
+[dir=rtl] body[data-scene="9"]:not(.ready) #stage:before{background-position:94% center}
 @media(max-width:700px),(max-aspect-ratio:4/5){body:not(.ready) #stage:before{background-size:95vw auto;background-position:center 42%}body[data-scene]:not(.ready):not([data-scene="0"]) #stage:before{background-position:center 12%!important;background-size:auto 43%}}

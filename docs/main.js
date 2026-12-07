@@ -77,8 +77,8 @@ all('.close').forEach(b=>b.onclick=()=>b.closest('dialog').close())
 
 const plans=all('[data-plan]')
 let plan=0
-const state=window.score={p:0,plan:0,split:0,focus:1,print:1,job:1,zoom:0,book:0,render:()=>{}}
-const keys=['split','focus','print','job','zoom']
+const state=window.score={p:0,plan:0,split:0,focus:1,print:1,job:1,zoom:0,online:1,manage:1,digital:1,book:0,render:()=>{}}
+const keys=['split','focus','print','job','zoom','online','manage','digital']
 function tween(key,value){
  if(quiet.matches||!window.gsap){state[key]=value;state.render();return}
  gsap.to(state,{[key]:value,duration:.7,ease:'power3.out',overwrite:'auto',onUpdate:()=>state.render()})
@@ -157,10 +157,10 @@ function update(){
  if(!stops.length)return
  const y=scrollY,idx=Math.max(0,stops.findLastIndex(s=>s<=y+1))
  const f=Math.min(1,Math.max(0,(y-stops[idx])/((stops[idx+1]||y+innerHeight)-stops[idx])))
- const from=[0,1,1,2,3,4,5,6,7,8,9],start=from[idx]
+ const from=[0,1,1,2,3,4,5,6,7,8,9,10,11,12],start=from[idx]
  const t=Math.min(1,Math.max(0,(f-.1)/.8))
- state.p=start+((from[idx+1]??9)-start)*t
- state.offset=idx===1?f:idx===2?f-1:idx>=3&&idx<=6?(f>.5?f-1:f):0
+ state.p=start+((from[idx+1]??12)-start)*t
+ state.offset=idx===1?f:idx===2?f-1:idx>=3&&idx<=9?(f>.5?f-1:f):0
  const next=String(Math.round(state.p))
  if(document.body.dataset.scene!==next)document.body.dataset.scene=next
  state.render()
